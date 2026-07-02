@@ -10,13 +10,57 @@
 
     <script>
         const pessoa = {
-            nome:"Arthur Elias"
-            saudacao: function(){
-                console.log("Olá,meu nome é" + this.nome)
-            } 
-        };
+  nome: "Arthur",
+  idade: 16,
+  peso: 50,
+  apresentar() {
+    console.log("Olá, meu nome é " + this.nome + "tenho " + this.idade + " anos e peso " + this.peso) + "kg.";
+  }
+};
 
-    pessoa.saudacao(); // Chama o método saudacao do objeto pessoa
+const carro = {
+  marca: "Toyota",
+  modelo: "Corolla",
+  ano: 2022,
+  ligar() {
+    console.log(this.marca + " " + this.modelo + " " + this.ano + " está ligado.");
+  }
+};
+
+const livro = {
+  titulo: "Sherlock Holmes um estudo em vermelho",
+  autor: "Arthur Conan Doyle",
+  paginas: 192,
+  Informaçoes() {
+    console.log(this.titulo + " de " + this.autor + " possui " + this.paginas + " páginas.");
+  }
+};
+
+const celular = {
+  marca: "Motorola",
+  modelo: "Moto G",
+  bateria: 100,
+  carregar() {
+    console.log("O celular " + this.marca + " do modelo " + this.modelo + " está carregado em " + this.bateria + "%.");
+  }
+};
+
+const cachorro = {
+  nome: "Nina",
+  raca: "Pitbull",
+  idade: 1,
+  latir() {
+    console.log(this.nome + " é da raça " + this.raca + " tem " + this.idade + " ano e está latindo: Au Au!");
+  }
+};
+
+// Exemplos de uso dos métodos
+pessoa.apresentar();
+carro.ligar();
+livro.Informaçoes();
+celular.carregar();
+cachorro.latir();
+
     </script>
 </body>
 </html>
